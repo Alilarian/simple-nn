@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Outputs created when you run things (not source code)
+model.pt
+*.out
+*.err
